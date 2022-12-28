@@ -1,5 +1,7 @@
 # **Тестирование класса MusicFile**
 
+![](https://sun9-86.userapi.com/impg/__gmC7fAa2tvMhguvk3d4D_ohwgG7gXCwh6vsw/gMYFhxuUlwc.jpg?size=797x261&quality=96&sign=eaa0b549b419c4b610742c5dd6539e00&type=album)
+
 ```
 
 class MusicFileTest{
