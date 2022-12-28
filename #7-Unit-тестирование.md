@@ -1,6 +1,7 @@
 # **Тестирование класса MusicFile**
 
-`
+```
+
 class MusicFileTest{
     MusicFile musicFile;
 
@@ -50,4 +51,5 @@ class MusicFileTest{
 
     }
 }
-`
+
+```
